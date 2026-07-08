@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mass Hiring Signal Detector
 
 ## Setup and Run
@@ -80,3 +81,6 @@ Limitations include:
 * Company press releases and careers pages are not yet included.
 
 Future improvements would include duplicate detection, sentiment analysis, additional trusted data sources, and more advanced text classification.
+=======
+# mass-hiring-detector
+>>>>>>> 4f7431d3502f19643e6b42bc83046a988dec5952
