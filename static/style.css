@@ -1,0 +1,159 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding:40px;
+}
+
+.container{
+    width:95%;
+    max-width:1100px;
+    background:#fff;
+    border-radius:15px;
+    padding:30px;
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+
+h1{
+    text-align:center;
+    color:#1e3a8a;
+    margin-bottom:30px;
+}
+
+.search-box{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-bottom:25px;
+}
+
+.search-box input{
+    flex:1;
+    min-width:250px;
+    padding:14px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.search-box input:focus{
+    outline:none;
+    border-color:#2563eb;
+}
+
+.search-box button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:14px 28px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.search-box button:hover{
+    background:#1d4ed8;
+}
+
+.loading{
+    display:none;
+    text-align:center;
+    color:#2563eb;
+    font-size:18px;
+    margin:20px 0;
+}
+
+#summary{
+    margin-top:20px;
+}
+
+.summary-card{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    background:#eef4ff;
+    border-radius:10px;
+    padding:20px;
+    margin-bottom:25px;
+}
+
+.summary-item{
+    text-align:center;
+}
+
+.summary-item h2{
+    color:#2563eb;
+    margin-bottom:5px;
+}
+
+#results{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(330px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-left:6px solid #2563eb;
+    border-radius:10px;
+    padding:18px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card h3{
+    color:#1e3a8a;
+    margin-bottom:12px;
+}
+
+.card p{
+    margin:8px 0;
+    line-height:1.5;
+}
+
+.card a{
+    color:#2563eb;
+    text-decoration:none;
+}
+
+.card a:hover{
+    text-decoration:underline;
+}
+
+pre{
+    background:#111827;
+    color:#00ff88;
+    padding:20px;
+    border-radius:10px;
+    margin-top:20px;
+    overflow:auto;
+    max-height:450px;
+}
+
+@media(max-width:768px){
+
+    .search-box{
+        flex-direction:column;
+    }
+
+    .search-box input,
+    .search-box button{
+        width:100%;
+    }
+
+    .summary-card{
+        flex-direction:column;
+        gap:15px;
+    }
+
+}

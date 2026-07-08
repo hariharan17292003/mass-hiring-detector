@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mass Hiring Signal Detector</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🚀 Mass Hiring Signal Detector</h1>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="company"
+                placeholder="Enter Company Name">
+
+            <input
+                type="text"
+                id="keyword"
+                placeholder="Keyword (Optional)">
+
+            <button onclick="searchSignals()">
+                Search
+            </button>
+
+        </div>
+
+        <div id="loading" class="loading">
+            Searching...
+        </div>
+
+        <div id="summary"></div>
+
+        <div id="results"></div>
+
+        <h2>JSON Response</h2>
+
+        <pre id="jsonData"></pre>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>
